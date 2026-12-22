@@ -10,4 +10,3 @@ Excel analysis of 2,520 IMDb movies using Pivot Tables, slicers, and charts.
 - Most Popular Genre: Drama (727 titles)
 - Slicers: Title, Genre, Performance, Director
 - Charts: Movie Releases by Year, Movie Distribution by Genre, Performance Category Breakdown, Top Directors & Average Rating
--
